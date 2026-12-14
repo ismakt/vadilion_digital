@@ -311,7 +311,7 @@ const translations = {
     'offices-link': 'Bureaux', 'contact-footer-link': 'Contact',
 
     'contact-text': 'Contactez-nous', 'contact-text2': 'Décrivez votre besoin, nous revenons vers vous rapidement.', 'btn-send': 'Envoyer',
-    'offices': 'Bureaux', 'office1-city': 'Bruxelles', 'office2-city': 'Liège', 'office3-city': 'Paris', 'office4-city': 'Monaco',
+    'offices': 'Bureaux', 'office1-city': 'Bruxelles',
     'office-note': '*Uniquement sur rendez-vous.'
   },
 
@@ -343,7 +343,7 @@ const translations = {
     'offices-link': 'Offices', 'contact-footer-link': 'Contact',
 
     'contact-text': 'Contact us', 'contact-text2': 'Tell us what you need and we will get back to you quickly.', 'btn-send': 'Send',
-    'offices': 'Offices', 'office1-city': 'Brussels', 'office2-city': 'Liège', 'office3-city': 'Paris', 'office4-city': 'Monaco',
+    'offices': 'Offices', 'office1-city': 'Brussels',
     'office-note': '*By appointment only.'
   }
 };
