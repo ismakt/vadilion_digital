@@ -43,11 +43,11 @@ const WORKS = [
   {
     id: 'aktam', art: 'aktam',
     fr: { name: 'AKTAM',
-      line: 'La plateforme de coursiers.',
-      text: "Commandez un retrait et une livraison, de n'importe où à n'importe où dans votre ville." },
+      line: 'La plateforme de coursiers en ville.',
+      text: "Un colis à récupérer, un document à déposer ? Commandez un retrait et une livraison, de n'importe où à n'importe où dans votre ville : un coursier s'en charge." },
     en: { name: 'AKTAM',
-      line: 'The courier platform.',
-      text: 'Book a pick-up and a delivery, from anywhere to anywhere in your city.' }
+      line: 'The city courier platform.',
+      text: 'A parcel to collect, a document to drop off? Book a pick-up and a delivery, from anywhere to anywhere in your city: a courier takes care of it.' }
   },
   {
     id: 'smart-in', art: 'map',
@@ -62,28 +62,28 @@ const WORKS = [
     id: 'prospection-tool', art: 'route',
     fr: { name: 'Prospection Tool',
       line: "L'outil des tournées commerciales.",
-      text: "Les visites sont classées dans l'ordre de la route, lancées dans Waze et suivies jusqu'à la relance. Chaque commercial retrouve sa progression sur tous ses appareils." },
+      text: "Les visites du jour sont classées dans l'ordre de la route, lancées dans Waze et suivies jusqu'à la relance. Le commercial retrouve sa progression sur tous ses appareils." },
     en: { name: 'Prospection Tool',
       line: 'The field sales round planner.',
-      text: 'Visits are sorted in road order, launched in Waze and tracked through to follow-up. Each sales rep picks up their progress on any device.' }
+      text: "The day's visits are sorted in road order, launched in Waze and tracked through to follow-up. Sales reps pick up their progress on any device." }
   },
   {
     id: 'city-by-night', art: 'night',
     fr: { name: 'City by Night',
       line: "L'essentiel, livré la nuit.",
-      text: "Repas, pharmacie, alimentation… tout l'essentiel livré à domicile, de 18h à 8h du matin." },
+      text: 'Quand tout est fermé, City by Night prend le relais : repas, pharmacie, courses et produits du quotidien livrés à domicile, de 18h à 8h du matin.' },
     en: { name: 'City by Night',
       line: 'The essentials, delivered at night.',
-      text: 'Meals, pharmacy, groceries… all the essentials delivered to your door, from 6 pm to 8 am.' }
+      text: 'When everything is closed, City by Night takes over: meals, pharmacy, groceries and everyday items delivered to your door, from 6 pm to 8 am.' }
   },
   {
     id: 'wasabi-dolce', art: 'direct',
     fr: { name: 'Wasabi & Dolce',
       line: "L'alternative aux plateformes monopolistes.",
-      text: "Wasabi pour les restaurants, Dolce pour les hôtels : les clients réguliers commandent et réservent en direct, et l'établissement économise une grande partie de la commission qu'il verserait aux grandes plateformes." },
+      text: "Wasabi pour les restaurants, Dolce pour les hôtels. Les clients fidèles commandent et réservent en direct, et l'établissement économise l'essentiel des commissions des grandes plateformes." },
     en: { name: 'Wasabi & Dolce',
       line: 'The alternative to monopoly platforms.',
-      text: 'Wasabi for restaurants, Dolce for hotels: regular customers order and book directly, and the business saves most of the commission it would otherwise pay the big platforms.' }
+      text: 'Wasabi for restaurants, Dolce for hotels. Loyal customers order and book directly, and the business saves most of the commission charged by the big platforms.' }
   }
 ];
 
