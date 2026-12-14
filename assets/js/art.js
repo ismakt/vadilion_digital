@@ -159,6 +159,18 @@ const ART = {
     + '<circle cx="177" cy="62" r="4" fill="#0d0d0d" stroke="#d9b56b" stroke-width="1.8"/>'
     + '</svg>',
 
+  /* AKTAM — plan de ville : trajet de la boutique au client */
+  aktam: '<svg class="ak-map" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'
+    + '<path class="ak-river" d="M-12 182 C 80 146, 170 128, 334 70"/>'
+    + '<path class="ak-street" d="M68 -6 C 78 70, 82 140, 74 206M206 -6 C 196 70, 198 140, 212 206M282 -6 C 276 80, 284 140, 292 206M-6 58 C 100 56, 200 48, 326 52M-6 118 C 100 124, 200 132, 326 124"/>'
+    + '<path class="ak-house" d="M23 97v-11l11-10 11 10v11z"/><path class="ak-house" d="M129 51v-11l11-10 11 10v11z"/><path class="ak-house" d="M239 101v-11l11-10 11 10v11z"/><path class="ak-house" d="M107 159v-11l11-10 11 10v11z"/><path class="ak-house" d="M259 159v-11l11-10 11 10v11z"/><path class="ak-house" d="M23 159v-11l11-10 11 10v11z"/>'
+    + '<g class="ak-poi" transform="translate(36 40)"><rect x="-11" y="-11" width="22" height="22" rx="6"/><path d="M-5 -2.5h10M-5 3h10"/></g><g class="ak-poi" transform="translate(250 40)"><rect x="-11" y="-11" width="22" height="22" rx="6"/><path d="M-5 -2.5h10M-5 3h10"/></g><g class="ak-poi" transform="translate(300 96)"><rect x="-11" y="-11" width="22" height="22" rx="6"/><path d="M-5 -2.5h10M-5 3h10"/></g><g class="ak-poi" transform="translate(150 150)"><rect x="-11" y="-11" width="22" height="22" rx="6"/><path d="M-5 -2.5h10M-5 3h10"/></g>'
+    + '<path class="ak-route" pathLength="1" d="M146 84 C 172 88, 186 100, 192 118 S 212 146, 236 150"/>'
+    + '<g class="ak-shop" transform="translate(146 84)"><rect x="-11" y="-11" width="22" height="22" rx="6"/><path d="M-5 -2.5h10M-5 3h10"/></g>'
+    + '<g class="ak-dest" transform="translate(236 150)"><circle class="ak-halo" r="18"/><circle r="8"/></g>'
+    + '<circle class="ak-dot" r="5.5"><animateMotion dur="3.6s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.75;1" calcMode="linear" path="M146 84 C 172 88, 186 100, 192 118 S 212 146, 236 150"/></circle>'
+    + '</svg>',
+
   /* Bullet Train — course entre une boutique et un client */
   delivery: '<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'
     + '<g stroke="#242019" stroke-width="1"><path d="M0 50h320M0 100h320M0 150h320M80 0v200M160 0v200M240 0v200"/></g>'

@@ -182,6 +182,23 @@ main { flex: 1; min-height: 0; display: flex; flex-direction: column; }
 
 .view.is-on { display: flex; }
 
+.sec-head { padding: 0 var(--gutter); margin-bottom: 16px; }
+
+.sec-head h2 {
+  font-size: clamp(21px, 5.4vw, 32px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.sec-head p {
+  margin: 8px auto 0;
+  max-width: 46ch;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--gold);
+}
+
 /* ============================
    ACCUEIL
    ============================ */
@@ -297,6 +314,16 @@ h1 {
 .ak-dest .ak-halo { fill: rgba(201, 162, 77, 0.25); transform-box: fill-box; transform-origin: center; animation: akHalo 3.6s ease-out infinite; }
 .ak-dot { fill: #fff3d1; filter: drop-shadow(0 0 2px rgba(255, 236, 190, 0.95)); }
 
+/* Même plan en grand format (carte AKTAM des réalisations) */
+.ak-map .ak-river     { stroke-width: 24; }
+.ak-map .ak-street    { stroke-width: 8; }
+.ak-map .ak-house     { stroke-width: 2.2; }
+.ak-map .ak-poi rect  { stroke-width: 2; }
+.ak-map .ak-poi path  { stroke-width: 2; }
+.ak-map .ak-shop path { stroke-width: 2.4; }
+.ak-map .ak-route     { stroke-width: 4.5; }
+.ak-map .ak-dot       { filter: drop-shadow(0 0 5px rgba(255, 236, 190, 0.95)); }
+
 @keyframes akDraw { 0% { stroke-dashoffset: 1; } 75%, 100% { stroke-dashoffset: 0; } }
 @keyframes akHalo { 0%, 70% { transform: scale(0.4); opacity: 0; } 80% { opacity: 1; } 100% { transform: scale(1.4); opacity: 0; } }
 
@@ -362,8 +389,46 @@ h1 {
 }
 
 /* ============================
-   CARTES
+   FILTRES & RAILS DE CARTES
    ============================ */
+.filters {
+  display: flex;
+  justify-content: safe center;
+  gap: 6px;
+  width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 0 var(--gutter);
+  margin-bottom: 14px;
+}
+
+.filters::-webkit-scrollbar { display: none; }
+
+.chip {
+  flex-shrink: 0;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted-2);
+  white-space: nowrap;
+  transition: color 0.18s, border-color 0.18s, background 0.18s;
+}
+
+.chip:hover { color: var(--text); border-color: var(--border-2); }
+.chip.is-on { background: var(--gold); border-color: var(--gold); color: #100c04; font-weight: 600; }
+
+/* Mobile : liste verticale (pas de carrousel) ; grille dès la tablette */
+.rail {
+  display: grid;
+  gap: 12px;
+  width: 100%;
+  max-width: calc(420px + 2 * var(--gutter));
+  margin: 0 auto;
+  padding: 2px var(--gutter) 6px;
+}
+
 /* Carte : panneau lisible, tout le contenu est visible (pas de fiche). */
 .card {
   display: flex;
@@ -389,6 +454,8 @@ h1 {
 
 .thumb svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 
+.work-card .thumb { aspect-ratio: 5 / 2; } /* mobile : bandeau moins haut */
+
 .thumb::after {
   content: '';
   position: absolute;
@@ -404,6 +471,11 @@ h1 {
   padding: 14px 16px 16px;
 }
 
+.meta { display: flex; align-items: center; gap: 7px; font-size: 11.5px; }
+.meta .kind  { color: var(--gold); font-weight: 600; }
+.meta .sep   { color: var(--border-2); }
+.meta .state { color: var(--muted-2); }
+
 .card h3 {
   margin-top: 6px;
   font-size: 17px;
@@ -418,6 +490,33 @@ h1 {
   line-height: 1.5;
   color: var(--muted);
 }
+
+.card .desc {
+  margin-top: 10px;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--muted-2);
+}
+
+/* Réalisations — lien public, calé en bas de la carte */
+.card-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  align-self: flex-start;
+  margin-top: auto;
+  padding-top: 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gold);
+  transition: color 0.18s;
+}
+
+.card-link:hover { color: var(--gold-light); }
+
+/* Zone de tap agrandie sans changer le visuel */
+.card-link::after { content: ''; position: absolute; inset: 0 -10px -12px; }
 
 /* ============================
    SOLUTIONS
@@ -470,7 +569,7 @@ h1 {
 .sol-cta .btn-solid { width: 100%; }
 .sol-cta p { font-size: 12.5px; line-height: 1.5; color: var(--muted-2); text-wrap: balance; }
 
-/* Cartes en grille */
+/* Cartes : même composant que les réalisations, en grille (pas de rail) */
 .sol-cards {
   display: grid;
   gap: 12px;
@@ -711,6 +810,7 @@ footer button:hover { color: var(--muted); }
 
 /* Écrans très bas (paysage mobile) : on resserre pour rester sans scroll */
 @media (max-height: 620px) {
+  .sec-head p { display: none; }
   .hero-art { display: none; }
 }
 
@@ -736,6 +836,11 @@ footer button:hover { color: var(--muted); }
     animation: none;
   }
 
+  .rail {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    max-width: calc(696px + 2 * var(--gutter));
+  }
 
   .sol-cards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -767,6 +872,24 @@ footer button:hover { color: var(--muted); }
   .nav-d    { display: flex; }
   .burger   { display: none; }
 /*  .head-cta { display: inline-flex; } */
+
+  .filters { justify-content: center; gap: 7px; }
+  .chip { padding: 7px 14px; }
+
+  /* Desktop : grille centrée. */
+  .rail {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 290px));
+    justify-content: center;
+    gap: 16px;
+    padding: 2px var(--gutter) 8px;
+  }
+  /* Réalisations : 3 colonnes maximum */
+  #work-rail {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 340px));
+    max-width: calc(3 * 340px + 2 * 16px + 2 * var(--gutter));
+    margin: 0 auto;
+  }
+  .work-card .thumb { aspect-ratio: 2 / 1; }
 
   /* Solutions : contact dans le flux */
   .sol-cta {
