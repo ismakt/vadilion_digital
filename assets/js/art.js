@@ -102,6 +102,26 @@ const ART = {
     + '<g transform="translate(178 118)"><path d="M0-22c-7 0-13 6-13 13 0 10 13 22 13 22s13-12 13-22c0-7-6-13-13-13z" fill="#0d0d0d" stroke="#d9b56b" stroke-width="1.6"/>'
     + '<circle cy="-9" r="4.2" fill="#d9b56b"/></g></svg>',
 
+  /* Wasabi & Dolce — restaurant et hôtel reliés en direct à leurs clients, via la même app */
+  direct: '<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'
+    + '<ellipse cx="160" cy="100" rx="130" ry="62" fill="#c9a24d" opacity=".045"/>'
+    + '<rect x="36" y="62" width="76" height="76" rx="16" fill="#111" stroke="#332c22"/>'
+    + '<path d="M52 116a22 22 0 0 1 44 0z" fill="#171310" stroke="#d9b56b" stroke-width="1.8" stroke-linejoin="round"/>'
+    + '<path d="M47 121h54" stroke="#c9a24d" stroke-width="2.2" stroke-linecap="round"/><circle cx="74" cy="91" r="3" fill="#d9b56b"/>'
+    + '<rect x="208" y="62" width="76" height="76" rx="16" fill="#111" stroke="#332c22"/>'
+    + '<path d="M222 124v-34M222 112h48v12M270 112v-6a8 8 0 0 0-8-8h-24v14" fill="none" stroke="#d9b56b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>'
+    + '<rect x="227" y="101" width="9" height="7" rx="2.5" fill="#c9a24d"/>'
+    + '<path class="wd-flow" d="M114 100h12M194 100h12" stroke="#d9b56b" stroke-width="2" stroke-linecap="round"/>'
+    + '<rect x="128" y="34" width="64" height="132" rx="12" fill="#111" stroke="#2f2a22" stroke-width="1.4"/>'
+    + '<rect x="150" y="40" width="20" height="3.5" rx="1.7" fill="#2a2620"/>'
+    + '<rect x="136" y="56" width="48" height="24" rx="6" fill="#171310" stroke="#3a3128"/>'
+    + '<path d="M142 74a7 7 0 0 1 14 0z" fill="none" stroke="#c9a24d" stroke-width="1.3"/><rect x="161" y="63" width="17" height="3.5" rx="1.7" fill="#4a4238"/><rect x="161" y="70" width="11" height="3" rx="1.5" fill="#3a332b"/>'
+    + '<rect x="136" y="86" width="48" height="24" rx="6" fill="#171310" stroke="#3a3128"/>'
+    + '<path d="M142 104v-10M142 100h14v4M156 100v-2a3 3 0 0 0-3-3h-7v5" fill="none" stroke="#c9a24d" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><rect x="161" y="93" width="17" height="3.5" rx="1.7" fill="#4a4238"/><rect x="161" y="100" width="11" height="3" rx="1.5" fill="#3a332b"/>'
+    + '<rect x="136" y="132" width="48" height="16" rx="6" fill="#c9a24d" opacity=".9"/>'
+    + '<path d="M154 140l4 4 8-8" fill="none" stroke="#100c04" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'
+    + '</svg>',
+
   /* Wasabi — QR code de table → commande sur mobile → ticket en cuisine */
   order: '<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'
     + '<ellipse cx="160" cy="100" rx="120" ry="60" fill="#c9a24d" opacity=".04"/>'
@@ -171,7 +191,7 @@ const ART = {
     + '<circle class="ak-dot" r="5.5"><animateMotion dur="3.6s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.75;1" calcMode="linear" path="M146 84 C 172 88, 186 100, 192 118 S 212 146, 236 150"/></circle>'
     + '</svg>',
 
-  /* City by Night — livraison de repas la nuit : lune, ville éclairée, trajet du restaurant au client */
+  /* City by Night — les essentiels livrés la nuit : lune, ville éclairée, restaurant, pharmacie, épicerie */
   night: '<svg class="cn" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'
     + '<circle class="cn-star cn-s0" cx="30" cy="40" r="1.2"/><circle class="cn-star cn-s1" cx="62" cy="28" r="0.9"/><circle class="cn-star cn-s2" cx="98" cy="52" r="1.3"/><circle class="cn-star cn-s0" cx="132" cy="34" r="1"/><circle class="cn-star cn-s1" cx="176" cy="46" r="0.8"/><circle class="cn-star cn-s2" cx="204" cy="30" r="1.2"/>'
     + '<circle class="cn-star cn-s0" cx="292" cy="36" r="1"/><circle class="cn-star cn-s1" cx="300" cy="78" r="0.8"/><circle class="cn-star cn-s2" cx="152" cy="64" r="0.7"/><circle class="cn-star cn-s0" cx="20" cy="74" r="0.8"/><mask id="cnMoon"><rect width="320" height="200" fill="#fff"/><circle cx="259" cy="50" r="15" fill="#000"/></mask><circle cx="250" cy="56" r="17" fill="#e2c27e" mask="url(#cnMoon)"/>'
@@ -201,7 +221,7 @@ const ART = {
     + '<rect x="314" y="112" width="4" height="5" rx=".8" fill="#1c1a16"/><rect x="296" y="124" width="4" height="5" rx=".8" fill="#1c1a16"/><rect x="305" y="124" width="4" height="5" rx=".8" fill="#1c1a16"/><rect x="314" y="124" width="4" height="5" rx=".8" fill="#1c1a16"/><rect x="296" y="136" width="4" height="5" rx=".8" fill="#1c1a16"/>'
     + '<rect x="305" y="136" width="4" height="5" rx=".8" fill="#d9b56b" opacity=".85"/><rect x="314" y="136" width="4" height="5" rx=".8" fill="#1c1a16"/><rect x="296" y="148" width="4" height="5" rx=".8" fill="#1c1a16"/><rect x="305" y="148" width="4" height="5" rx=".8" fill="#1c1a16"/><rect x="314" y="148" width="4" height="5" rx=".8" fill="#1c1a16"/>'
     + '<rect x="296" y="160" width="4" height="5" rx=".8" fill="#1c1a16"/><rect x="305" y="160" width="4" height="5" rx=".8" fill="#1c1a16"/><rect x="314" y="160" width="4" height="5" rx=".8" fill="#1c1a16"/><rect x="296" y="172" width="4" height="5" rx=".8" fill="#1c1a16"/><rect x="305" y="172" width="4" height="5" rx=".8" fill="#d9b56b" opacity=".85"/>'
-    + '<rect x="314" y="172" width="4" height="5" rx=".8" fill="#1c1a16"/><path d="M36 96h30l-4-8H40z" fill="#c9a24d" opacity=".9"/><path d="M51 88 C 86 58, 150 62, 180 84 S 228 104, 242 108" fill="none" stroke="#4a4238" stroke-width="1.8" stroke-dasharray="5 6" stroke-linecap="round"/><path class="cn-route" pathLength="1" d="M51 88 C 86 58, 150 62, 180 84 S 228 104, 242 108" fill="none" stroke="#d9b56b" stroke-width="2.4" stroke-linecap="round"/>'
+    + '<rect x="314" y="172" width="4" height="5" rx=".8" fill="#1c1a16"/><path d="M36 96h30l-4-8H40z" fill="#c9a24d" opacity=".9"/><g transform="translate(148 120)"><rect x="-8" y="-8" width="16" height="16" rx="4" fill="#c9a24d"/><path d="M0 -4.5v9M-4.5 0h9" stroke="#120d04" stroke-width="2.6" stroke-linecap="round"/></g><g transform="translate(275 116)"><rect x="-8" y="-8" width="16" height="16" rx="4" fill="#171310" stroke="#c9a24d" stroke-width="1.4"/><path d="M-4 -1.5h8l-1 6h-6z M-2 -1.5v-1.5a2 2 0 0 1 4 0v1.5" fill="none" stroke="#d9b56b" stroke-width="1.3" stroke-linejoin="round"/></g><path d="M51 88 C 86 58, 150 62, 180 84 S 228 104, 242 108" fill="none" stroke="#4a4238" stroke-width="1.8" stroke-dasharray="5 6" stroke-linecap="round"/><path class="cn-route" pathLength="1" d="M51 88 C 86 58, 150 62, 180 84 S 228 104, 242 108" fill="none" stroke="#d9b56b" stroke-width="2.4" stroke-linecap="round"/>'
     + '<g transform="translate(242 108)"><circle class="cn-halo" r="12" fill="rgba(201,162,77,.25)"/><circle r="5" fill="#c9a24d"/></g><circle r="4" fill="#fff3d1" style="filter:drop-shadow(0 0 4px rgba(255,236,190,.95))"><animateMotion dur="4s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.75;1" calcMode="linear" path="M51 88 C 86 58, 150 62, 180 84 S 228 104, 242 108"/></circle>'
     + '</svg>',
 
