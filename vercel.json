@@ -1,9 +1,24 @@
 {
+  "rewrites": [
+    { "source": "/commercial", "destination": "/commercial/index.html" }
+  ],
+  "redirects": [
+    { "source": "/supabase/:path*", "destination": "/", "permanent": false }
+  ],
   "headers": [
     {
       "source": "/(.*)",
       "missing": [{ "type": "host", "value": "^(www\\.)?vadiliondigital\\.be$" }],
       "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+    },
+    {
+      "source": "/commercial(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" },
+        { "key": "Cache-Control", "value": "no-cache" },
+        { "key": "X-Frame-Options", "value": "DENY" },
+        { "key": "Referrer-Policy", "value": "same-origin" }
+      ]
     }
   ]
 }
