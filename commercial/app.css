@@ -421,3 +421,8 @@ td.actions .btn-ghost, td.actions .btn-danger { margin-left: 6px; }
 /* Statut de vente cliquable (admin) */
 .badge-btn { padding: 0; border-radius: 999px; }
 .badge-btn:hover .badge { filter: brightness(1.25); }
+
+/* Points des solutions (comme sur le site) */
+.card .points { display: grid; gap: 5px; margin-top: 8px; padding: 0; list-style: none; font-size: 13px; line-height: 1.45; color: var(--muted); }
+.card .points li { position: relative; padding-left: 14px; }
+.card .points li::before { content: ''; position: absolute; left: 0; top: 0.55em; width: 5px; height: 5px; border-radius: 50%; background: var(--gold); }

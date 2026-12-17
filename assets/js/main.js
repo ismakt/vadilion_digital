@@ -46,14 +46,14 @@ const $$ = function (sel) { return Array.prototype.slice.call(document.querySele
    ============================================================ */
 function art(key) { return window.getArt ? window.getArt(key) : ''; }
 
-/* Carte solution : illustration, nom, une phrase. */
+/* Carte solution : illustration, nom, trois points courts. */
 function solutionCardHtml(o) {
   const t = o[currentLang];
   return '<article class="card sol-card">'
     +   '<div class="thumb">' + art(o.art) + '</div>'
     +   '<div class="card-body">'
     +     '<h3>' + t.name + '</h3>'
-    +     '<p class="line">' + t.text + '</p>'
+    +     '<ul class="points">' + t.points.map(function (p) { return '<li>' + p + '</li>'; }).join('') + '</ul>'
     +   '</div>'
     + '</article>';
 }
@@ -247,6 +247,8 @@ function initContactForm() {
 const STRINGS = {
   fr: { fillAll: 'Veuillez remplir tous les champs.', sending: 'Envoi…',
         sent: 'Message envoyé ✅', sendError: "Erreur lors de l'envoi ❌" },
+  nl: { fillAll: 'Gelieve alle velden in te vullen.', sending: 'Verzenden…',
+        sent: 'Bericht verzonden ✅', sendError: 'Fout bij het verzenden ❌' },
   en: { fillAll: 'Please fill in all fields.', sending: 'Sending…',
         sent: 'Message sent ✅', sendError: 'Sending failed ❌' }
 };
@@ -259,18 +261,16 @@ const translations = {
 
     'kicker-1': 'B2B',
     'hero-title': 'Des solutions digitales sur mesure pour les entreprises.',
-    'hero-lede': 'Applications, sites web, automatisation et analyse de données\u00a0: nous concevons des solutions adaptées à vos besoins.',
+    'hero-lede': 'Nous adaptons la technologie à vos besoins pour résoudre vos problématiques, automatiser vos tâches et faciliter votre quotidien.',
     'hero-cta1': 'Voir nos solutions',
     'hero-cta2': 'Prendre rendez-vous',
 
     'solutions-kicker': 'Nos solutions',
     'solutions-title': 'Développement sur mesure.',
-    'solutions-sub': "Un seul interlocuteur, de l'idée à la mise en ligne.",
     'cta-btn': 'Contactez-nous',
-    'cta-text': 'Un projet en tête\u00a0? Réponse rapide, sans engagement.',
 
     'works-title': 'Réalisations',
-    'works-sub': 'Quelques-uns de nos projets.',
+    'works-sub': 'Quelques projets réalisés pour nos clients.',
 
 
     'dnav-home': 'Accueil', 'dnav-solutions': 'Solutions', 'dnav-works': 'Réalisations',
@@ -283,23 +283,47 @@ const translations = {
     'office-note': '*Uniquement sur rendez-vous.'
   },
 
+  nl: {
+    'nav-home': 'Home', 'nav-solutions': 'Oplossingen', 'nav-works': 'Realisaties',
+
+    'kicker-1': 'B2B',
+    'hero-title': 'Digitale oplossingen op maat voor bedrijven.',
+    'hero-lede': 'Wij stemmen technologie af op uw noden om uw uitdagingen op te lossen, uw taken te automatiseren en uw dagelijkse werk te vereenvoudigen.',
+    'hero-cta1': 'Bekijk onze oplossingen',
+    'hero-cta2': 'Afspraak maken',
+
+    'solutions-kicker': 'Onze oplossingen',
+    'solutions-title': 'Ontwikkeling op maat.',
+    'cta-btn': 'Contacteer ons',
+
+    'works-title': 'Realisaties',
+    'works-sub': 'Enkele projecten die we voor onze klanten realiseerden.',
+
+    'dnav-home': 'Home', 'dnav-solutions': 'Oplossingen', 'dnav-works': 'Realisaties',
+    'dnav-offices': 'Kantoren', 'dnav-cta': 'Afspraak maken',
+
+    'offices-link': 'Kantoren', 'contact-footer-link': 'Contact',
+
+    'contact-text': 'Contacteer ons', 'contact-text2': 'Beschrijf uw behoefte, wij nemen snel contact met u op.', 'btn-send': 'Verzenden',
+    'offices': 'Kantoren', 'office1-city': 'Brussel',
+    'office-note': '*Enkel op afspraak.'
+  },
+
   en: {
     'nav-home': 'Home', 'nav-solutions': 'Solutions', 'nav-works': 'Our work',
 
     'kicker-1': 'B2B',
     'hero-title': 'Custom digital solutions for businesses.',
-    'hero-lede': 'Apps, websites, automation and data analysis: we design solutions tailored to your needs.',
+    'hero-lede': 'We shape technology around your needs to solve your challenges, automate your tasks and make your day-to-day easier.',
     'hero-cta1': 'See our solutions',
     'hero-cta2': 'Book a meeting',
 
     'solutions-kicker': 'Our solutions',
     'solutions-title': 'Custom development.',
-    'solutions-sub': 'One point of contact, from idea to launch.',
     'cta-btn': 'Contact us',
-    'cta-text': 'Have a project in mind? Quick reply, no commitment.',
 
     'works-title': 'Our work',
-    'works-sub': 'A few of our projects.',
+    'works-sub': 'A few projects built for our clients.',
 
 
 
@@ -316,6 +340,7 @@ const translations = {
 
 const placeholders = {
   fr: { 'contact-name': 'Nom',  'contact-info': 'E-mail ou téléphone', 'contact-message': 'Comment pouvons-nous vous aider\u00a0?' },
+  nl: { 'contact-name': 'Naam', 'contact-info': 'E-mail of telefoon',  'contact-message': 'Hoe kunnen we u helpen?' },
   en: { 'contact-name': 'Name', 'contact-info': 'Email or phone',      'contact-message': 'How can we help you?' }
 };
 
@@ -340,9 +365,10 @@ function setLanguage(lang) {
     if (el) el.placeholder = placeholders[lang][id];
   });
 
-  const fr = $('#fr-btn'), en = $('#en-btn');
-  if (fr) fr.classList.toggle('is-on', lang === 'fr');
-  if (en) en.classList.toggle('is-on', lang === 'en');
+  ['fr', 'nl', 'en'].forEach(function (l) {
+    const b = $('#' + l + '-btn');
+    if (b) b.classList.toggle('is-on', l === lang);
+  });
   document.documentElement.lang = lang;
 
   if (typeof window.closeWasabiSimulator === 'function') window.closeWasabiSimulator();
@@ -350,7 +376,7 @@ function setLanguage(lang) {
   renderAll();
 }
 
-['fr', 'en'].forEach(function (lang) {
+['fr', 'nl', 'en'].forEach(function (lang) {
   const el = $('#' + lang + '-btn');
   if (!el) return;
   el.addEventListener('click', function () { setLanguage(lang); });
@@ -366,6 +392,15 @@ function setLanguage(lang) {
    chargement : le HTML statique et translations.fr ne peuvent
    plus diverger.
    ============================================================ */
-setLanguage('fr');
+/* Navigateur réglé en néerlandais : le site s'ouvre en NL. */
+function initialLang() {
+  try {
+    const l = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
+    if (l.indexOf('nl') === 0) return 'nl';
+  } catch (_) {}
+  return 'fr';
+}
+
+setLanguage(initialLang());
 initContactForm();
 showView('home');

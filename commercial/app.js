@@ -328,10 +328,14 @@
      PAGES
      ============================================================ */
   const SOLUTIONS = [
-    { art: 'apps',  name: 'Applications & sites', text: 'Applications web et mobiles, sites vitrines, espaces clients.' },
-    { art: 'tools', name: 'Outils internes', text: 'Des outils métier adaptés aux process : planning, suivi, gestion.' },
-    { art: 'flow',  name: 'Automatisation', text: "Gain de temps et de productivité. Moins d'erreurs, plus de résultat." },
-    { art: 'dash',  name: 'Tableaux de bord', text: 'Données centralisées, indicateurs suivis en temps réel.' }
+    { art: 'tools', name: 'Application interne', points: [
+      'Automatisation des tâches répétitives et chronophages',
+      "Vue globale et suivi de l'activité et des résultats",
+      'Gestion simplifiée des stocks et des disponibilités'] },
+    { art: 'apps', name: 'Application & site web vitrine', points: [
+      'Une présence en ligne à la hauteur de votre établissement',
+      'Référencement dans les recherches Google',
+      'Espace client dédié, prise de rendez-vous et historique du suivi client'] }
   ];
 
   function pageAccueil(el) {
@@ -344,7 +348,7 @@
 
       + '<div class="core">'
       +   '<h2>Notre métier : le développement de solutions sur mesure pour les entreprises.</h2>'
-      +   '<p>On part du besoin de l\'entreprise, pas d\'un produit à placer. Applications, sites web, automatisation et analyse de données : nous concevons la solution adaptée, avec un seul interlocuteur de l\'idée à la mise en ligne.</p>'
+      +   '<p>On part du besoin de l\'entreprise, pas d\'un produit à placer. Nous adaptons la technologie à ses besoins pour résoudre ses problématiques, automatiser ses tâches et faciliter son quotidien.</p>'
       +   '<p>Les apps publiées sont là pour faciliter tes rendez-vous : du concret à montrer tout de suite. Mais ce qu\'on vend avant tout, c\'est notre capacité à construire ce dont le client a besoin.</p>'
       +   '<ul><li>Apps internes</li><li>Apps pour les clients de l\'entreprise</li><li>Programmes de fidélité</li><li>Sites vitrines</li><li>Automatisation des processus</li><li>Tableaux de bord</li></ul>'
       + '</div>'
@@ -357,7 +361,7 @@
       + '<section class="section"><h2>Ce que nous proposons</h2><p class="sub">Les mêmes solutions que sur vadiliondigital.be, pour garder le même discours.</p>'
       +   '<div class="grid">' + SOLUTIONS.map(function (s) {
             return '<article class="card"><div class="thumb">' + (window.getArt ? window.getArt(s.art) : '') + '</div>'
-              + '<div class="card-body"><h3>' + esc(s.name) + '</h3><p class="line">' + esc(s.text) + '</p></div></article>';
+              + '<div class="card-body"><h3>' + esc(s.name) + '</h3><ul class="points">' + s.points.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul></div></article>';
           }).join('') + '</div>'
       + '</section>'
 
