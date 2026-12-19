@@ -66,7 +66,7 @@ function workCardHtml(w) {
     +   '<div class="thumb">' + art(w.art) + '</div>'
     +   '<div class="card-body">'
     +     '<h3>' + t.name + '</h3>'
-    +     '<p class="line">' + t.line + '</p>'
+    +     (t.line ? '<p class="line">' + t.line + '</p>' : '')
     +     '<p class="desc">' + t.text + '</p>'
     +   '</div>'
     + '</article>';
@@ -272,8 +272,8 @@ const translations = {
 
     'works-title': 'Réalisations',
     'works-sub': 'Fort de notre expérience, nous accompagnons nos clients depuis plus de 5 ans.',
-    'works-sub2': 'Parmi nos réalisations figurent notamment\u00a0:',
-    'works-more': 'Et de nombreux autres projets.',
+    'works-sub2': 'Parmi les solutions que nous avons réalisées figurent notamment\u00a0:',
+    'works-more': "Et de nombreux autres projets. Chaque solution est adaptée à l'entreprise qui nous l'a confiée\u00a0: elles ne sont donc pas consultables en ligne.",
 
 
     'dnav-home': 'Accueil', 'dnav-solutions': 'Solutions', 'dnav-works': 'Réalisations',
@@ -301,8 +301,8 @@ const translations = {
 
     'works-title': 'Realisaties',
     'works-sub': 'Dankzij onze ervaring begeleiden we onze klanten al meer dan 5 jaar.',
-    'works-sub2': 'Tot onze realisaties behoren onder meer:',
-    'works-more': 'En nog vele andere projecten.',
+    'works-sub2': 'Tot de oplossingen die we realiseerden, behoren onder meer:',
+    'works-more': 'En nog vele andere projecten. Elke oplossing is afgestemd op het bedrijf dat ze ons toevertrouwde en is daarom niet online te bekijken.',
 
     'dnav-home': 'Home', 'dnav-solutions': 'Oplossingen', 'dnav-works': 'Realisaties',
     'dnav-offices': 'Kantoren', 'dnav-cta': 'Afspraak maken',
@@ -329,8 +329,8 @@ const translations = {
 
     'works-title': 'Our work',
     'works-sub': 'Drawing on our experience, we have been supporting our clients for more than 5 years.',
-    'works-sub2': 'Our work includes:',
-    'works-more': 'And many other projects.',
+    'works-sub2': 'The solutions we have built include:',
+    'works-more': 'And many other projects. Each solution is tailored to the business that entrusted it to us, so they are not available to view online.',
 
 
 

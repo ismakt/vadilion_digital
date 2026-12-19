@@ -13,7 +13,8 @@
      Par langue : name, lead (accroche), label + text (détail)
 
    WORKS — champs : id, art
-     Par langue : name, line, text (essence du projet, 2 phrases max)
+     Par langue : name (type de solution, jamais le nom du projet), text
+     Projets réalisés pour des clients : pas de nom ni de lien publics.
    ============================================================ */
 
 const SOLUTIONS = [
@@ -51,63 +52,48 @@ const SOLUTIONS = [
 
 const WORKS = [
   {
-    id: 'aktam', art: 'aktam',
-    fr: { name: 'Aktam',
-      line: 'Plateforme de livraison locale P2P.',
-      text: "Dans l'esprit d'Uber ou de Glovo, mais avec un concept différenciant\u00a0: elle connecte habitants et livreurs, et permet de commander à domicile dans tous les commerces de la ville." },
-    nl: { name: 'Aktam',
-      line: 'Lokaal P2P-leveringsplatform.',
-      text: 'In de geest van Uber of Glovo, maar met een onderscheidend concept: het verbindt inwoners en koeriers, zodat u bij alle handelszaken in de stad kunt bestellen met levering aan huis.' },
-    en: { name: 'Aktam',
-      line: 'Local P2P delivery platform.',
-      text: 'In the spirit of Uber or Glovo, but with a distinctive concept: it connects residents and couriers, making home delivery possible from every shop in town.' }
+    id: 'livraison-locale', art: 'courier',
+    fr: { name: 'Plateforme de livraison locale P2P',
+      text: "Dans l'esprit d'Uber ou de Glovo, mais avec un concept différenciant\u00a0: habitants et livreurs sont connectés, et chacun peut commander à domicile dans tous les commerces de la ville." },
+    nl: { name: 'Lokaal P2P-leveringsplatform',
+      text: 'In de geest van Uber of Glovo, maar met een onderscheidend concept: inwoners en koeriers worden verbonden, zodat iedereen bij alle handelszaken in de stad kan bestellen met levering aan huis.' },
+    en: { name: 'Local P2P delivery platform',
+      text: 'In the spirit of Uber or Glovo, but with a distinctive concept: residents and couriers are connected, so anyone can order home delivery from every shop in town.' }
   },
   {
-    id: 'smart-in', art: 'map',
-    fr: { name: 'Smart-In',
-      line: "Outil d'intelligence territoriale.",
+    id: 'intelligence-territoriale', art: 'map',
+    fr: { name: "Outil d'intelligence territoriale",
       text: "Une image réelle, transparente et chiffrée de chaque quartier, pour préparer sereinement un investissement immobilier, l'ouverture d'une enseigne ou un projet de vie." },
-    nl: { name: 'Smart-In',
-      line: 'Tool voor buurtanalyse.',
+    nl: { name: 'Tool voor buurtanalyse',
       text: 'Een reëel, transparant en becijferd beeld van elke wijk, om een vastgoedinvestering, de opening van een winkel of een levensproject goed voor te bereiden.' },
-    en: { name: 'Smart-In',
-      line: 'Location intelligence tool.',
+    en: { name: 'Location intelligence tool',
       text: 'A real, transparent, data-driven picture of each neighbourhood, to plan a property investment, a store opening or a life project with confidence.' }
   },
   {
-    id: 'wasabi-dolce', art: 'direct',
-    fr: { name: 'Wasabi & Dolce',
-      line: 'Plateformes alternatives aux grands monopoles.',
-      text: "Wasabi pour les restaurants, Dolce pour les hôtels, face aux géants comme Uber ou Booking. Les clients réguliers passent en direct, et l'établissement récupère le manque à gagner des commissions." },
-    nl: { name: 'Wasabi & Dolce',
-      line: 'Alternatieven voor de grote monopolies.',
-      text: 'Wasabi voor restaurants, Dolce voor hotels, als alternatief voor reuzen als Uber of Booking. Vaste klanten bestellen rechtstreeks, en de zaak recupereert wat ze aan commissies verloor.' },
-    en: { name: 'Wasabi & Dolce',
-      line: 'Alternatives to the big monopolies.',
-      text: 'Wasabi for restaurants, Dolce for hotels, as an alternative to giants like Uber or Booking. Regular customers go direct, and the business wins back the revenue lost to commissions.' }
+    id: 'commande-directe', art: 'direct',
+    fr: { name: 'Plateformes alternatives aux grands monopoles',
+      text: "Pour les restaurants et les hôtels, face aux géants comme Uber ou Booking\u00a0: les clients réguliers commandent et réservent en direct, et l'établissement récupère le manque à gagner des commissions." },
+    nl: { name: 'Alternatieven voor de grote monopolies',
+      text: 'Voor restaurants en hotels, tegenover reuzen als Uber of Booking: vaste klanten bestellen en reserveren rechtstreeks, en de zaak recupereert wat ze aan commissies verloor.' },
+    en: { name: 'Alternatives to the big monopolies',
+      text: 'For restaurants and hotels, facing giants like Uber or Booking: regular customers order and book directly, and the business wins back the revenue lost to commissions.' }
   },
   {
-    id: 'prospection-tool', art: 'route',
-    fr: { name: 'Prospection Tool',
-      line: 'Outil de prospection.',
+    id: 'prospection', art: 'route',
+    fr: { name: 'Outil de prospection',
       text: 'Suivi des prospects, notes en temps réel, vue carte, contacts et exports\u00a0: sur le terrain, la prise de notes et le suivi deviennent beaucoup plus simples.' },
-    nl: { name: 'Prospection Tool',
-      line: 'Prospectietool.',
+    nl: { name: 'Prospectietool',
       text: 'Opvolging van prospecten, notities in realtime, kaartweergave, contacten en exports: notities nemen en opvolgen op het terrein wordt een stuk eenvoudiger.' },
-    en: { name: 'Prospection Tool',
-      line: 'Prospecting tool.',
+    en: { name: 'Prospecting tool',
       text: 'Lead tracking, real-time notes, map view, contacts and exports: note-taking and follow-up in the field become much easier.' }
   },
   {
-    id: 'city-by-night', art: 'night',
-    fr: { name: 'City by Night',
-      line: 'Plateforme de livraison de nuit.',
+    id: 'livraison-nuit', art: 'night',
+    fr: { name: 'Plateforme de livraison de nuit',
       text: 'Les produits essentiels des magasins livrés la nuit, quand tout le reste est fermé.' },
-    nl: { name: 'City by Night',
-      line: 'Platform voor nachtlevering.',
+    nl: { name: 'Platform voor nachtlevering',
       text: "Essentiële winkelproducten 's nachts geleverd, wanneer al de rest gesloten is." },
-    en: { name: 'City by Night',
-      line: 'Night-time delivery platform.',
+    en: { name: 'Night-time delivery platform',
       text: 'Essential shop products delivered at night, when everything else is closed.' }
   }
 ];

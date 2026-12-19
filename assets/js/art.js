@@ -90,7 +90,7 @@ const ART = {
     + '<g fill="#4a4238"><circle cx="102" cy="76" r="3"/><circle cx="240" cy="72" r="3"/>'
     + '<circle cx="214" cy="164" r="3"/><circle cx="96" cy="150" r="3"/></g></svg>',
 
-  /* Smart-In (réalisations) — carte choroplèthe */
+  /* Intelligence territoriale (réalisations) — carte choroplèthe */
   map: '<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'
     + '<g stroke="#2a2620" stroke-width="1" fill="none"><path d="M0 60h320M0 110h320M0 155h320M70 0v200M145 0v200M215 0v200M270 0v200"/></g>'
     + '<rect x="70" y="60" width="75" height="50" fill="#c9a24d" opacity=".42"/>'
@@ -102,7 +102,7 @@ const ART = {
     + '<g transform="translate(178 118)"><path d="M0-22c-7 0-13 6-13 13 0 10 13 22 13 22s13-12 13-22c0-7-6-13-13-13z" fill="#0d0d0d" stroke="#d9b56b" stroke-width="1.6"/>'
     + '<circle cy="-9" r="4.2" fill="#d9b56b"/></g></svg>',
 
-  /* Wasabi & Dolce — restaurant et hôtel reliés en direct à leurs clients, via la même app */
+  /* Commande directe — restaurant et hôtel reliés en direct à leurs clients, via la même app */
   direct: '<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'
     + '<ellipse cx="160" cy="100" rx="130" ry="62" fill="#c9a24d" opacity=".045"/>'
     + '<rect x="36" y="62" width="76" height="76" rx="16" fill="#111" stroke="#332c22"/>'
@@ -122,7 +122,7 @@ const ART = {
     + '<path d="M154 140l4 4 8-8" fill="none" stroke="#100c04" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'
     + '</svg>',
 
-  /* Wasabi — QR code de table → commande sur mobile → ticket en cuisine */
+  /* Commande à table — QR code → commande sur mobile → ticket en cuisine */
   order: '<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'
     + '<ellipse cx="160" cy="100" rx="120" ry="60" fill="#c9a24d" opacity=".04"/>'
     + '<rect x="40" y="52" width="72" height="72" rx="8" fill="#111" stroke="#332c22"/>'
@@ -144,7 +144,7 @@ const ART = {
     + '</svg>',
 
 
-  /* Prospection Tool — tournée ordonnée par la route, visites faites, prochain arrêt, app sur mobile */
+  /* Prospection — tournée ordonnée par la route, visites faites, prochain arrêt, app sur mobile */
   route: '<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'
     + '<g stroke="#242019" stroke-width="1"><path d="M0 50h320M0 100h320M0 150h320M80 0v200M160 0v200M240 0v200"/></g>'
     + '<path d="M150 98 186 128 206 66" fill="none" stroke="#4a4238" stroke-width="1.8" stroke-dasharray="6 6" stroke-linecap="round" stroke-linejoin="round"/>'
@@ -179,8 +179,8 @@ const ART = {
     + '<circle cx="177" cy="62" r="4" fill="#0d0d0d" stroke="#d9b56b" stroke-width="1.8"/>'
     + '</svg>',
 
-  /* AKTAM — plan de ville : trajet de la boutique au client */
-  aktam: '<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'
+  /* Livraison locale — plan de ville : trajet de la boutique au client */
+  courier: '<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'
     + '<path class="ak-river" d="M-12 182 C 80 146, 170 128, 334 70"/>'
     + '<path class="ak-street" d="M68 -6 C 78 70, 82 140, 74 206M206 -6 C 196 70, 198 140, 212 206M282 -6 C 276 80, 284 140, 292 206M-6 58 C 100 56, 200 48, 326 52M-6 118 C 100 124, 200 132, 326 124"/>'
     + '<path class="ak-house" d="M23 97v-11l11-10 11 10v11z"/><path class="ak-house" d="M129 51v-11l11-10 11 10v11z"/><path class="ak-house" d="M239 101v-11l11-10 11 10v11z"/><path class="ak-house" d="M107 159v-11l11-10 11 10v11z"/><path class="ak-house" d="M259 159v-11l11-10 11 10v11z"/><path class="ak-house" d="M23 159v-11l11-10 11 10v11z"/>'
@@ -191,7 +191,7 @@ const ART = {
     + '<circle class="ak-dot" r="5.5"><animateMotion dur="3.6s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.75;1" calcMode="linear" path="M146 84 C 172 88, 186 100, 192 118 S 212 146, 236 150"/></circle>'
     + '</svg>',
 
-  /* City by Night — les essentiels livrés la nuit : lune, ville éclairée, restaurant, pharmacie, épicerie */
+  /* Livraison de nuit — lune, ville éclairée, restaurant, pharmacie, épicerie */
   night: '<svg class="cn" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'
     + '<circle class="cn-star cn-s0" cx="30" cy="40" r="1.2"/><circle class="cn-star cn-s1" cx="62" cy="28" r="0.9"/><circle class="cn-star cn-s2" cx="98" cy="52" r="1.3"/><circle class="cn-star cn-s0" cx="132" cy="34" r="1"/><circle class="cn-star cn-s1" cx="176" cy="46" r="0.8"/><circle class="cn-star cn-s2" cx="204" cy="30" r="1.2"/>'
     + '<circle class="cn-star cn-s0" cx="292" cy="36" r="1"/><circle class="cn-star cn-s1" cx="300" cy="78" r="0.8"/><circle class="cn-star cn-s2" cx="152" cy="64" r="0.7"/><circle class="cn-star cn-s0" cx="20" cy="74" r="0.8"/><mask id="cnMoon"><rect width="320" height="200" fill="#fff"/><circle cx="259" cy="50" r="15" fill="#000"/></mask><circle cx="250" cy="56" r="17" fill="#e2c27e" mask="url(#cnMoon)"/>'
@@ -241,7 +241,7 @@ const ART = {
     + '<g transform="translate(272 60)"><path d="M0-18c-6 0-11 5-11 11 0 8 11 18 11 18s11-10 11-18c0-6-5-11-11-11z" fill="#0d0d0d" stroke="#d9b56b" stroke-width="1.6"/>'
     + '<circle cy="-7" r="3.6" fill="#d9b56b"/></g></svg>',
 
-  /* Dolce — établissement et calendrier de réservation */
+  /* Réservation — établissement et calendrier de réservation */
   booking: '<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'
     + '<rect x="26" y="34" width="96" height="140" rx="8" fill="#111" stroke="#332c22"/>'
     + '<g fill="#171310" stroke="#3a3128">'

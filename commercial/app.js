@@ -77,7 +77,7 @@
 
   /* Illustrations du site (assets/js/art.js) associées aux fiches */
   const ART_BY_NAME = {
-    'aktam': 'aktam', 'smart-in': 'map', 'prospection tool': 'route', 'city by night': 'night',
+    'aktam': 'courier', 'smart-in': 'map', 'prospection tool': 'route', 'city by night': 'night',
     'wasabi': 'order', 'dolce': 'booking', 'wasabi & dolce': 'direct',
     'applications & sites': 'apps', 'site vitrine': 'apps', 'outils internes': 'tools',
     'automatisation': 'flow', 'tableaux de bord': 'dash', 'programme de fidélité': 'direct'

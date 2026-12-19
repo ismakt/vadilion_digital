@@ -203,7 +203,9 @@ main { flex: 1; min-height: 0; display: flex; flex-direction: column; }
 .sec-head .sec-sub2 { margin-top: 4px; font-size: 13px; font-weight: 400; color: var(--muted); }
 
 .works-more {
+  max-width: 60ch;
   margin: 18px auto 0;
+  text-wrap: balance;
   padding: 0 var(--gutter);
   font-size: 13px;
   font-style: italic;
@@ -259,7 +261,7 @@ h1 {
 .lede { margin-top: 14px; font-size: 14px; line-height: 1.65; color: var(--muted); }
 
 /* ============================
-   AKTAM — plan de ville animé (illustration de la carte Réalisations)
+   Livraison locale — plan de ville animé (illustration de la carte Réalisations)
    ============================ */
 .ak-river     { fill: none; stroke: #2c3640; stroke-width: 24; stroke-linecap: round; }
 .ak-street    { fill: none; stroke: #2a2b2e; stroke-width: 8; stroke-linecap: round; }
@@ -283,13 +285,13 @@ h1 {
 @keyframes akDraw { 0% { stroke-dashoffset: 1; } 75%, 100% { stroke-dashoffset: 0; } }
 @keyframes akHalo { 0%, 70% { transform: scale(0.4); opacity: 0; } 80% { opacity: 1; } 100% { transform: scale(1.4); opacity: 0; } }
 
-/* City by Night — étoiles qui scintillent, trajet qui se trace */
+/* Livraison de nuit — étoiles qui scintillent, trajet qui se trace */
 .cn-star  { fill: #e8d3a0; animation: cnTwinkle 3s ease-in-out infinite; }
 .cn-s1    { animation-delay: -1s; }
 .cn-s2    { animation-delay: -2s; }
 .cn-route { stroke-dasharray: 1; animation: akDraw 4s linear infinite; }
 .cn-halo  { transform-box: fill-box; transform-origin: center; animation: akHalo 4s ease-out infinite; }
-/* Wasabi & Dolce — commandes et réservations qui circulent en direct */
+/* Commande directe — commandes et réservations qui circulent en direct */
 .wd-flow  { stroke-dasharray: 3 5; animation: wdFlow 1.2s linear infinite; }
 @keyframes wdFlow { to { stroke-dashoffset: -16; } }
 @keyframes cnTwinkle { 0%, 100% { opacity: .25; } 50% { opacity: .9; } }
