@@ -271,7 +271,9 @@ const translations = {
     'cta-btn': 'Contactez-nous',
 
     'works-title': 'Réalisations',
-    'works-sub': 'Quelques projets réalisés pour nos clients.',
+    'works-sub': 'Fort de notre expérience, nous accompagnons nos clients depuis plus de 5 ans.',
+    'works-sub2': 'Parmi nos réalisations figurent notamment\u00a0:',
+    'works-more': 'Et de nombreux autres projets.',
 
 
     'dnav-home': 'Accueil', 'dnav-solutions': 'Solutions', 'dnav-works': 'Réalisations',
@@ -298,7 +300,9 @@ const translations = {
     'cta-btn': 'Contacteer ons',
 
     'works-title': 'Realisaties',
-    'works-sub': 'Enkele projecten die we voor onze klanten realiseerden.',
+    'works-sub': 'Dankzij onze ervaring begeleiden we onze klanten al meer dan 5 jaar.',
+    'works-sub2': 'Tot onze realisaties behoren onder meer:',
+    'works-more': 'En nog vele andere projecten.',
 
     'dnav-home': 'Home', 'dnav-solutions': 'Oplossingen', 'dnav-works': 'Realisaties',
     'dnav-offices': 'Kantoren', 'dnav-cta': 'Afspraak maken',
@@ -324,7 +328,9 @@ const translations = {
     'cta-btn': 'Contact us',
 
     'works-title': 'Our work',
-    'works-sub': 'A few projects built for our clients.',
+    'works-sub': 'Drawing on our experience, we have been supporting our clients for more than 5 years.',
+    'works-sub2': 'Our work includes:',
+    'works-more': 'And many other projects.',
 
 
 

@@ -199,6 +199,18 @@ main { flex: 1; min-height: 0; display: flex; flex-direction: column; }
   color: var(--gold);
 }
 
+.sec-head p { text-wrap: balance; }
+.sec-head .sec-sub2 { margin-top: 4px; font-size: 13px; font-weight: 400; color: var(--muted); }
+
+.works-more {
+  margin: 18px auto 0;
+  padding: 0 var(--gutter);
+  font-size: 13px;
+  font-style: italic;
+  color: var(--muted);
+  text-align: center;
+}
+
 /* ============================
    ACCUEIL
    ============================ */

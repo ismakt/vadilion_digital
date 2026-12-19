@@ -53,62 +53,62 @@ const WORKS = [
   {
     id: 'aktam', art: 'aktam',
     fr: { name: 'Aktam',
-      line: 'Plateforme de coursiers en ville.',
-      text: 'Tous les commerces de votre ville livrables chez vous grâce à un réseau de coursiers.' },
+      line: 'Plateforme de livraison locale P2P.',
+      text: "Dans l'esprit d'Uber ou de Glovo, mais avec un concept différenciant\u00a0: elle connecte habitants et livreurs, et permet de commander à domicile dans tous les commerces de la ville." },
     nl: { name: 'Aktam',
-      line: 'Koeriersplatform in de stad.',
-      text: 'Alle handelszaken in uw stad aan huis geleverd, dankzij een netwerk van koeriers.' },
+      line: 'Lokaal P2P-leveringsplatform.',
+      text: 'In de geest van Uber of Glovo, maar met een onderscheidend concept: het verbindt inwoners en koeriers, zodat u bij alle handelszaken in de stad kunt bestellen met levering aan huis.' },
     en: { name: 'Aktam',
-      line: 'City courier platform.',
-      text: 'Every shop in your city delivered to your door, through a network of couriers.' }
+      line: 'Local P2P delivery platform.',
+      text: 'In the spirit of Uber or Glovo, but with a distinctive concept: it connects residents and couriers, making home delivery possible from every shop in town.' }
   },
   {
     id: 'smart-in', art: 'map',
     fr: { name: 'Smart-In',
       line: "Outil d'intelligence territoriale.",
-      text: 'Une adresse suffit pour analyser le quartier\u00a0: prix, sécurité, composition culturelle, tendances, projets urbains, etc.' },
+      text: "Une image réelle, transparente et chiffrée de chaque quartier, pour préparer sereinement un investissement immobilier, l'ouverture d'une enseigne ou un projet de vie." },
     nl: { name: 'Smart-In',
       line: 'Tool voor buurtanalyse.',
-      text: 'Eén adres volstaat om de buurt te analyseren: prijzen, veiligheid, culturele samenstelling, trends, stadsprojecten enz.' },
+      text: 'Een reëel, transparant en becijferd beeld van elke wijk, om een vastgoedinvestering, de opening van een winkel of een levensproject goed voor te bereiden.' },
     en: { name: 'Smart-In',
       line: 'Location intelligence tool.',
-      text: 'One address is enough to analyse the neighbourhood: prices, safety, cultural makeup, trends, urban projects and more.' }
-  },
-  {
-    id: 'prospection-tool', art: 'route',
-    fr: { name: 'Prospection Tool',
-      line: 'Outil des tournées commerciales.',
-      text: 'Organisation de la tournée et suivi des résultats de prospection.' },
-    nl: { name: 'Prospection Tool',
-      line: 'Tool voor commerciële rondes.',
-      text: 'Planning van de ronde en opvolging van de prospectieresultaten.' },
-    en: { name: 'Prospection Tool',
-      line: 'Field sales round planner.',
-      text: 'Plans the sales round and tracks prospecting results.' }
-  },
-  {
-    id: 'city-by-night', art: 'night',
-    fr: { name: 'City by Night',
-      line: "L'essentiel, livré la nuit.",
-      text: 'Quand tout est fermé, City by Night prend le relais\u00a0: produits essentiels, repas, pharmacie et courses livrés à domicile.' },
-    nl: { name: 'City by Night',
-      line: "Het essentiële, 's nachts geleverd.",
-      text: 'Als alles dicht is, neemt City by Night het over: basisproducten, maaltijden, apotheek en boodschappen aan huis geleverd.' },
-    en: { name: 'City by Night',
-      line: 'The essentials, delivered at night.',
-      text: 'When everything is closed, City by Night takes over: essentials, meals, pharmacy and groceries delivered to your door.' }
+      text: 'A real, transparent, data-driven picture of each neighbourhood, to plan a property investment, a store opening or a life project with confidence.' }
   },
   {
     id: 'wasabi-dolce', art: 'direct',
     fr: { name: 'Wasabi & Dolce',
-      line: "L'alternative aux plateformes monopolistes.",
-      text: "Wasabi pour les restaurants, Dolce pour les hôtels. Les clients fidèles commandent et réservent en direct, et l'établissement économise l'essentiel des commissions." },
+      line: 'Plateformes alternatives aux grands monopoles.',
+      text: "Wasabi pour les restaurants, Dolce pour les hôtels, face aux géants comme Uber ou Booking. Les clients réguliers passent en direct, et l'établissement récupère le manque à gagner des commissions." },
     nl: { name: 'Wasabi & Dolce',
-      line: 'Het alternatief voor de monopolieplatformen.',
-      text: 'Wasabi voor restaurants, Dolce voor hotels. Vaste klanten bestellen en reserveren rechtstreeks, en de zaak bespaart het grootste deel van de commissies.' },
+      line: 'Alternatieven voor de grote monopolies.',
+      text: 'Wasabi voor restaurants, Dolce voor hotels, als alternatief voor reuzen als Uber of Booking. Vaste klanten bestellen rechtstreeks, en de zaak recupereert wat ze aan commissies verloor.' },
     en: { name: 'Wasabi & Dolce',
-      line: 'The alternative to monopoly platforms.',
-      text: 'Wasabi for restaurants, Dolce for hotels. Loyal customers order and book directly, and the business saves most of the commission.' }
+      line: 'Alternatives to the big monopolies.',
+      text: 'Wasabi for restaurants, Dolce for hotels, as an alternative to giants like Uber or Booking. Regular customers go direct, and the business wins back the revenue lost to commissions.' }
+  },
+  {
+    id: 'prospection-tool', art: 'route',
+    fr: { name: 'Prospection Tool',
+      line: 'Outil de prospection.',
+      text: 'Suivi des prospects, notes en temps réel, vue carte, contacts et exports\u00a0: sur le terrain, la prise de notes et le suivi deviennent beaucoup plus simples.' },
+    nl: { name: 'Prospection Tool',
+      line: 'Prospectietool.',
+      text: 'Opvolging van prospecten, notities in realtime, kaartweergave, contacten en exports: notities nemen en opvolgen op het terrein wordt een stuk eenvoudiger.' },
+    en: { name: 'Prospection Tool',
+      line: 'Prospecting tool.',
+      text: 'Lead tracking, real-time notes, map view, contacts and exports: note-taking and follow-up in the field become much easier.' }
+  },
+  {
+    id: 'city-by-night', art: 'night',
+    fr: { name: 'City by Night',
+      line: 'Plateforme de livraison de nuit.',
+      text: 'Les produits essentiels des magasins livrés la nuit, quand tout le reste est fermé.' },
+    nl: { name: 'City by Night',
+      line: 'Platform voor nachtlevering.',
+      text: "Essentiële winkelproducten 's nachts geleverd, wanneer al de rest gesloten is." },
+    en: { name: 'City by Night',
+      line: 'Night-time delivery platform.',
+      text: 'Essential shop products delivered at night, when everything else is closed.' }
   }
 ];
 
