@@ -10,7 +10,7 @@
    Tout est affiché directement sur la carte (pas de fiche).
 
    SOLUTIONS — champs : id, art (clé art.js)
-     Par langue : name, points (3 lignes courtes)
+     Par langue : name, lead (accroche), label + text (détail)
 
    WORKS — champs : id, art
      Par langue : name, line, text (essence du projet, 2 phrases max)
@@ -18,34 +18,34 @@
 
 const SOLUTIONS = [
   {
-    id: 'application-interne', art: 'tools',
-    fr: { name: 'Application interne', points: [
-      'Automatisation des tâches répétitives et chronophages',
-      "Vue globale et suivi de l'activité et des résultats",
-      'Gestion simplifiée des stocks et des disponibilités' ] },
-    nl: { name: 'Interne applicatie', points: [
-      'Automatisering van repetitieve en tijdrovende taken',
-      'Globaal overzicht en opvolging van activiteit en resultaten',
-      'Eenvoudig beheer van voorraad en beschikbaarheid' ] },
-    en: { name: 'Internal app', points: [
-      'Automation of repetitive, time-consuming tasks',
-      'A global view and tracking of activity and results',
-      'Easier management of stock and availability' ] }
+    id: 'applications-internes', art: 'tools',
+    fr: { name: 'Applications internes',
+      lead: 'Votre propre outil de gestion, pensé pour votre façon de travailler.',
+      label: 'Application sur mesure\u00a0:',
+      text: 'tâches automatisées, suivi de l\u2019activité, stocks, plannings et plus.' },
+    nl: { name: 'Interne applicaties',
+      lead: 'Uw eigen beheertool, afgestemd op uw manier van werken.',
+      label: 'Applicatie op maat:',
+      text: 'geautomatiseerde taken, opvolging van de activiteit, voorraad, planningen en meer.' },
+    en: { name: 'Internal apps',
+      lead: 'Your own management tool, built around the way you work.',
+      label: 'Custom app:',
+      text: 'automated tasks, activity tracking, stock, schedules and more.' }
   },
   {
-    id: 'application-site-vitrine', art: 'apps',
-    fr: { name: 'Application & site web vitrine', points: [
-      'Une présence en ligne à la hauteur de votre établissement',
-      'Référencement dans les recherches Google',
-      'Espace client dédié, prise de rendez-vous et historique du suivi client' ] },
-    nl: { name: 'Applicatie & bedrijfswebsite', points: [
-      'Een online aanwezigheid die past bij uw zaak',
-      'Vindbaar in de zoekresultaten van Google',
-      'Eigen klantenzone, online afspraken en opvolgingshistoriek per klant' ] },
-    en: { name: 'App & showcase website', points: [
-      'An online presence that matches your business',
-      'Visibility in Google searches',
-      'Dedicated customer area, online booking and customer history' ] }
+    id: 'business-essentials', art: 'apps',
+    fr: { name: 'Business Essentials',
+      lead: 'Une présence en ligne à la hauteur de votre établissement.',
+      label: 'Site web moderne\u00a0:',
+      text: 'présentation soignée, prise de rendez-vous, espace clients et plus.' },
+    nl: { name: 'Business Essentials',
+      lead: 'Een online aanwezigheid die uw zaak waardig is.',
+      label: 'Moderne website:',
+      text: 'verzorgde voorstelling, online afspraken, klantenzone en meer.' },
+    en: { name: 'Business Essentials',
+      lead: 'An online presence that lives up to your business.',
+      label: 'Modern website:',
+      text: 'polished presentation, online booking, customer area and more.' }
   }
 ];
 

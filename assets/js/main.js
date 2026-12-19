@@ -46,14 +46,15 @@ const $$ = function (sel) { return Array.prototype.slice.call(document.querySele
    ============================================================ */
 function art(key) { return window.getArt ? window.getArt(key) : ''; }
 
-/* Carte solution : illustration, nom, trois points courts. */
+/* Carte solution : illustration, nom, accroche, détail. */
 function solutionCardHtml(o) {
   const t = o[currentLang];
   return '<article class="card sol-card">'
     +   '<div class="thumb">' + art(o.art) + '</div>'
     +   '<div class="card-body">'
     +     '<h3>' + t.name + '</h3>'
-    +     '<ul class="points">' + t.points.map(function (p) { return '<li>' + p + '</li>'; }).join('') + '</ul>'
+    +     '<p class="line">' + t.lead + '</p>'
+    +     '<p class="desc"><b>' + t.label + '</b> ' + t.text + '</p>'
     +   '</div>'
     + '</article>';
 }

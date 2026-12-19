@@ -328,14 +328,12 @@
      PAGES
      ============================================================ */
   const SOLUTIONS = [
-    { art: 'tools', name: 'Application interne', points: [
-      'Automatisation des tâches répétitives et chronophages',
-      "Vue globale et suivi de l'activité et des résultats",
-      'Gestion simplifiée des stocks et des disponibilités'] },
-    { art: 'apps', name: 'Application & site web vitrine', points: [
-      'Une présence en ligne à la hauteur de votre établissement',
-      'Référencement dans les recherches Google',
-      'Espace client dédié, prise de rendez-vous et historique du suivi client'] }
+    { art: 'tools', name: 'Applications internes',
+      lead: 'Votre propre outil de gestion, pensé pour votre façon de travailler.',
+      label: 'Application sur mesure :', text: "tâches automatisées, suivi de l'activité, stocks, plannings et plus." },
+    { art: 'apps', name: 'Business Essentials',
+      lead: 'Une présence en ligne à la hauteur de votre établissement.',
+      label: 'Site web moderne :', text: 'présentation soignée, prise de rendez-vous, espace clients et plus.' }
   ];
 
   function pageAccueil(el) {
@@ -361,7 +359,7 @@
       + '<section class="section"><h2>Ce que nous proposons</h2><p class="sub">Les mêmes solutions que sur vadiliondigital.be, pour garder le même discours.</p>'
       +   '<div class="grid">' + SOLUTIONS.map(function (s) {
             return '<article class="card"><div class="thumb">' + (window.getArt ? window.getArt(s.art) : '') + '</div>'
-              + '<div class="card-body"><h3>' + esc(s.name) + '</h3><ul class="points">' + s.points.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul></div></article>';
+              + '<div class="card-body"><h3>' + esc(s.name) + '</h3><p class="line">' + esc(s.lead) + '</p><p class="line"><b style="color:var(--gold-light);font-weight:600">' + esc(s.label) + '</b> ' + esc(s.text) + '</p></div></article>';
           }).join('') + '</div>'
       + '</section>'
 
