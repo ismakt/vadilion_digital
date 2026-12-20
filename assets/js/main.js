@@ -272,7 +272,6 @@ const translations = {
 
     'works-title': 'Réalisations',
     'works-sub': 'Quelques projets réalisés pour nos clients.',
-    'works-more': "Et de nombreux autres projets. Chaque solution est adaptée à l'entreprise qui nous l'a confiée\u00a0: elles ne sont donc pas consultables en ligne.",
 
 
     'dnav-home': 'Accueil', 'dnav-solutions': 'Solutions', 'dnav-works': 'Réalisations',
@@ -300,7 +299,6 @@ const translations = {
 
     'works-title': 'Realisaties',
     'works-sub': 'Enkele projecten die we voor onze klanten realiseerden.',
-    'works-more': 'En nog vele andere projecten. Elke oplossing is afgestemd op het bedrijf dat ze ons toevertrouwde en is daarom niet online te bekijken.',
 
     'dnav-home': 'Home', 'dnav-solutions': 'Oplossingen', 'dnav-works': 'Realisaties',
     'dnav-offices': 'Kantoren', 'dnav-cta': 'Afspraak maken',
@@ -327,7 +325,6 @@ const translations = {
 
     'works-title': 'Our work',
     'works-sub': 'A few projects built for our clients.',
-    'works-more': 'And many other projects. Each solution is tailored to the business that entrusted it to us, so they are not available to view online.',
 
 
 

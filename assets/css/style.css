@@ -201,16 +201,6 @@ main { flex: 1; min-height: 0; display: flex; flex-direction: column; }
 
 .sec-head p { text-wrap: balance; }
 
-.works-more {
-  max-width: 60ch;
-  margin: 18px auto 0;
-  text-wrap: balance;
-  padding: 0 var(--gutter);
-  font-size: 13px;
-  font-style: italic;
-  color: var(--muted);
-  text-align: center;
-}
 
 /* ============================
    ACCUEIL
@@ -382,7 +372,7 @@ h1 {
   margin-top: 5px;
   font-size: 13px;
   line-height: 1.5;
-  color: var(--muted);
+  color: #ececec;
 }
 
 .sol-card .desc b { font-weight: 600; color: var(--gold-light); }
@@ -391,7 +381,7 @@ h1 {
   margin-top: 10px;
   font-size: 12.5px;
   line-height: 1.6;
-  color: var(--muted-2);
+  color: #ececec;
 }
 
 
